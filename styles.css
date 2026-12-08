@@ -346,3 +346,17 @@ a { color: inherit; }
 @media (max-width: 960px) { .events-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .events-grid { grid-template-columns: 1fr; } }
 @media (max-width: 1100px) and (min-width: 861px) { .nav-links { gap: 20px; } .nav-links .lang-item { padding-left: 20px; } }
+
+/* ---------- Sections plus délimitées ---------- */
+:root { --gray: #efeff2; }
+.tile + .tile, .page-hero + .tile { border-top: 1px solid #dcdce1; }
+.tile.black + .footer, .tile + .footer { border-top: 1px solid #dcdce1; }
+.tile-head .h1, .page-hero .h1 { font-size: clamp(36px, 5vw, 56px); font-weight: 800; letter-spacing: -0.02em; }
+.tile-head .h1::after, .page-hero .h1::after {
+  content: ""; display: block; width: 56px; height: 4px; border-radius: 2px;
+  background: var(--red); margin-top: 22px;
+}
+.tile-head.center .h1::after, .page-hero .h1::after { margin-left: auto; margin-right: auto; }
+.tile.black .h1::after { display: none; }
+.tile-head { margin-bottom: 64px; }
+.tile-head .lede { margin-top: 22px; }
