@@ -8,7 +8,9 @@ French is the default, at the site root. The English version is in `en/`, with t
 ## Pages
 - `index.html` — home
 - `services.html` — paid courses, registration form, community services
-- `communaute.html` — events, achievements, partners
+- `evenements.html` — community events (no dates, since they recur)
+- `accomplissements.html` — awards and funding
+- `partenaires.html` — partners
 - `equipe.html` — team (22 people, grouped)
 - `contact.html` — contact details and form
 
@@ -17,7 +19,7 @@ French is the default, at the site root. The English version is in `en/`, with t
 2. Go to Settings → Pages → Deploy from branch → `main` / root.
 3. The preview link is `https://<username>.github.io/medcco/`.
 
-Every page has `<meta name="robots" content="noindex, nofollow">` so the preview stays out of Google. **Remove that line from all 10 pages (5 French + 5 English) at launch.**
+Every page has `<meta name="robots" content="noindex, nofollow">` so the preview stays out of Google. **Remove that line from all 14 pages (7 French + 7 English) at launch.**
 
 ## Launch on medcco.ca
 1. Settings → Pages → Custom domain: `medcco.ca` (this creates a `CNAME` file).
@@ -29,7 +31,7 @@ Every page has `<meta name="robots" content="noindex, nofollow">` so the preview
 
 ## Before launch
 - **Images**: the photos and logos are still loaded from the client's Wix (static.wixstatic.com). Get the original files, put them in `images/`, and replace the URLs. Otherwise they will disappear when the Wix account is closed.
-- **Logo**: the header uses a heart icon and the "MedCCO" wordmark. Replace them with the official logo (SVG) if the client wants.
+- **Logo**: the header uses the official logo from the current site (hosted on Wix). If it doesn't load, a heart icon and "MedCCO" show instead. Move it to `images/` along with the other images.
 - **Forms**: the forms open the visitor's email app with the message already filled in. To receive submissions directly, connect Formspree or Web3Forms (change the `<form>` action).
 - **Testimonials**: the 3 testimonials from the old site were not carried over because they have no names. Add them once the client provides names or roles.
 - **Bateau-Dragon**: no photo was available. The card shows a heart icon.

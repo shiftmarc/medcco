@@ -3,7 +3,9 @@
   var EN = (document.documentElement.lang || '').indexOf('en') === 0;
   // Masque les images qui ne chargent pas (évite l'icône d'image brisée)
   document.querySelectorAll('img').forEach(function (im) {
-    var hide = function () { im.style.visibility = 'hidden'; };
+    var hide = im.classList.contains('brand-logo')
+      ? function () { im.closest('.brand').classList.add('no-logo'); }
+      : function () { im.style.visibility = 'hidden'; };
     if (im.complete && im.naturalWidth === 0) hide();
     im.addEventListener('error', hide);
   });

@@ -323,3 +323,26 @@ a { color: inherit; }
   .ecg path { stroke-dashoffset: 0; }
   .hero-copy > * { opacity: 1; }
 }
+
+/* ---------- Logo ---------- */
+.brand-logo { height: 30px; width: auto; display: block; }
+.brand-fallback { display: none; align-items: center; gap: 8px; }
+.brand.no-logo .brand-logo { display: none; }
+.brand.no-logo .brand-fallback { display: inline-flex; }
+.footer-brand .brand-logo { height: 26px; }
+.footer-brand .brand-fallback { font-size: 15px; }
+
+/* ---------- Accueil : raccourcis ---------- */
+.explore { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.explore-card { background: var(--gray); border-radius: 24px; padding: 32px; text-decoration: none; display: flex; flex-direction: column; gap: 8px; transition: background .2s ease; }
+.explore-card:hover { background: #ebebf0; }
+.explore-card .muted { font-size: 15px; }
+.explore-card .more { margin-top: 10px; }
+@media (max-width: 800px) { .explore { grid-template-columns: 1fr; } }
+
+/* ---------- Page Événements ---------- */
+.events-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.events-grid .event { background: var(--white); }
+@media (max-width: 960px) { .events-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .events-grid { grid-template-columns: 1fr; } }
+@media (max-width: 1100px) and (min-width: 861px) { .nav-links { gap: 20px; } .nav-links .lang-item { padding-left: 20px; } }
