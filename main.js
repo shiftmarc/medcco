@@ -1,5 +1,6 @@
 /* MedCCO — scripts partagés */
 (function () {
+  var EN = (document.documentElement.lang || '').indexOf('en') === 0;
   // Masque les images qui ne chargent pas (évite l'icône d'image brisée)
   document.querySelectorAll('img').forEach(function (im) {
     var hide = function () { im.style.visibility = 'hidden'; };
@@ -34,7 +35,7 @@
       var open = m.classList.toggle('open');
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       var t = m.querySelector('.toggle');
-      if (t) t.textContent = open ? 'Masquer' : 'Lire la bio';
+      if (t) t.textContent = open ? (EN ? 'Hide' : 'Masquer') : (EN ? 'Read bio' : 'Lire la bio');
     });
   });
 
@@ -55,7 +56,7 @@
       });
       window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
       var status = form.querySelector('.form-status');
-      if (status) status.textContent = 'Votre application de courriel s’ouvre avec le message prêt à envoyer.';
+      if (status) status.textContent = EN ? 'Your email app is opening with the message ready to send.' : 'Votre application de courriel s’ouvre avec le message prêt à envoyer.';
     });
   });
 })();

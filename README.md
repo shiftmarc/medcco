@@ -2,6 +2,9 @@
 
 Static site (HTML, CSS and a little JS). No build step is needed.
 
+## Languages
+French is the default, at the site root. The English version is in `en/`, with the same file names. Every page has a "English" / "Français" link that opens the same page in the other language.
+
 ## Pages
 - `index.html` — home
 - `services.html` — paid courses, registration form, community services
@@ -14,7 +17,7 @@ Static site (HTML, CSS and a little JS). No build step is needed.
 2. Go to Settings → Pages → Deploy from branch → `main` / root.
 3. The preview link is `https://<username>.github.io/medcco/`.
 
-Every page has `<meta name="robots" content="noindex, nofollow">` so the preview stays out of Google. **Remove that line from all 5 pages at launch.**
+Every page has `<meta name="robots" content="noindex, nofollow">` so the preview stays out of Google. **Remove that line from all 10 pages (5 French + 5 English) at launch.**
 
 ## Launch on medcco.ca
 1. Settings → Pages → Custom domain: `medcco.ca` (this creates a `CNAME` file).
