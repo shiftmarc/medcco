@@ -8,7 +8,7 @@ French is the default, at the site root. The English version is in `en/`, with t
 ## Pages
 - `index.html` — home
 - `services.html` — paid courses, registration form, community services
-- `evenements.html` — community events (no dates, since they recur)
+- `evenements.html` — community events
 - `accomplissements.html` — awards and funding
 - `partenaires.html` — partners
 - `equipe.html` — team (22 people, grouped)
