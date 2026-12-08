@@ -379,3 +379,7 @@ a { color: inherit; }
 
 .tile.home#communaute .explore-card { background: var(--pink); }
 .tile.home#communaute .explore-card:hover { background: #f6e1e3; }
+
+/* Distinctions : afficher l'image entière (affiches avec texte) */
+.award-img { background: #fff; }
+.award-img img { object-fit: contain; }
