@@ -376,7 +376,6 @@ a { color: inherit; }
 
 .tile.pink { background: var(--pink); }
 .tile.pink .course { background: #fff; }
-.tile.pink .tile-head .h1 { color: #8f0010; }
 
 .tile.home#communaute .explore-card { background: var(--pink); }
 .tile.home#communaute .explore-card:hover { background: #f6e1e3; }
